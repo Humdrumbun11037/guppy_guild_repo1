@@ -1,4 +1,26 @@
 #include <SFML/Graphics.hpp>
+#include <iostream>
+#include <string>
+//The main goal of including vector is to have unlimited, theoretically, children for a BTNode
+#include <vector>
+using namespace std;
+
+//This class will be the nodes of the behaviour tree
+class BTNode {
+	private:
+	
+};
+
+//The main part of the game. The guppy class.
+class Guppy {
+	private:
+	int health;
+	string name;
+	//The pointer to the head of a behviour tree
+	BTNode* head;
+
+	public:
+};
 
 int main()
 {

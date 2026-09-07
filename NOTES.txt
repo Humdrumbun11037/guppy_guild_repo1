@@ -1,0 +1,1 @@
+MUST EDIT CMakeLists.txt if any c++ files are added/removed
